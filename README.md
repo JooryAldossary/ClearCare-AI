@@ -10,7 +10,7 @@ A Human-Computer Interaction (HCI) project exploring an explainable AI healthcar
 
 Developed collaboratively as part of the Human-Computer Interaction project at Imam Abdulrahman Bin Faisal University.
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Fatima Alzayer
 - Kholod Alattas
 - Ruaa Alghamdi
