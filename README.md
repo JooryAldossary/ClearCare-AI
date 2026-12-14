@@ -4,7 +4,6 @@ A Human-Computer Interaction (HCI) project exploring an explainable AI healthcar
 
 ## Project Files
 
-- [Project overview](Read%20Me.jpeg)
 - [Interactive prototype source (.rp)](HCI%20Project.rp)
 
 ## Contributors
