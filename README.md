@@ -1,6 +1,10 @@
 # ClearCare AI
 
-A collaborative university project in Human-Computer Interaction (HCI) at Imam Abdulrahman Bin Faisal University.
+<p align="center">
+  <img src="Read%20Me.jpeg" alt="ClearCare AI project cover" width="550">
+</p>
+
+A Human-Computer Interaction (HCI) project exploring an explainable AI healthcare assistant for elderly users in Saudi Arabia, developed collaboratively for CIS 422 at Imam Abdulrahman Bin Faisal University. The repository contains the interactive interface prototype.
 
 ## Project Files
 
